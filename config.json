@@ -1,0 +1,64 @@
+{
+    "season": {
+        "week_start": 10,
+        "week_end": 48,
+        "min_races": 20,
+        "max_races": 26,
+        "max_consecutive_races": 3,
+        "max_triple_headers": 3,
+        "max_inactivity_weeks": 3
+    },
+    "summer_break": {
+        "weeks": [31, 32, 33, 34],
+        "race_before_week": 30,
+        "race_after_week": 35
+    },
+    "fixed_events": {
+        "monaco": {
+            "circuit_id": "c8",
+            "week": 22
+        },
+        "post_summer": {
+            "circuit_ids": ["c9", "c12"],
+            "week": 35
+        },
+        "opener": {
+            "circuit_ids": ["c1", "c5"]
+        },
+        "finale": {
+            "circuit_id": "c24"
+        }
+    },
+    "emission_factors": {
+        "air_kg_co2_per_km": 41.24,
+        "land_kg_co2_per_km": 4.29
+    },
+    "normalization": {
+        "carbon_min": 25000000,
+        "carbon_max": 100000000,
+        "benefit_min": 2400000000,
+        "benefit_max": 3500000000
+    },
+    "metaheuristics": {
+        "simulated_annealing": {
+            "initial_acceptance_rate": 0.8,
+            "cooling_rate": 0.95,
+            "iterations_per_temperature": 100,
+            "min_temperature": 0.01,
+            "max_reheats": 3,
+            "stagnation_limit": 10
+        },
+        "tabu_search": {
+            "tabu_tenure": 10,
+            "max_iterations": 5000,
+            "neighbourhood_sample_ratio": 0.4,
+            "stagnation_limit": 500
+        },
+        "vns": {
+            "max_iterations": 5000,
+            "max_restarts": 5,
+            "perturbation_moves": 4,
+            "stagnation_limit": 500
+        }
+    }
+}

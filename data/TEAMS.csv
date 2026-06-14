@@ -1,0 +1,13 @@
+team_id,team_name,team_hq,team_country,distance_a_t_hq,team_airport,team_airport_code
+t1,Oracle Red Bull Racing,Milton Keynes,United Kingdom,102.6,London Heathrow Airport,LHR
+t2,Mercedes-AMG Petronas Formula One Team,Brackley,United Kingdom,40.7,London Heathrow Airport,LHR
+t3,Scuderia Ferrari HP,Maranello,Italy,42.8,Bologna Guglielmo Marconi Airport,BLQ
+t4,McLaren Formula 1 Team,Woking,United Kingdom,21.7,London Heathrow Airport,LHR
+t5,Aston Martin Aramco Formula One Team,Silverstone,United Kingdom,108.3,London Heathrow Airport,LHR
+t6,BWT Alpine Formula One Team,Enstone,United Kingdom,97.8,London Heathrow Airport,LHR
+t7,Atlassian Williams F1 Team,Grove,United Kingdom,95.3,London Heathrow Airport,LHR
+t8,Visa Cash App Racing Bulls Formula One Team,Faenza,Italy,60.4,Bologna Guglielmo Marconi Airport,BLQ
+t9,MoneyGram Haas F1 Team,Banbury,United Kingdom,97.4,London Heathrow Airport,LHR
+t10,Audi Revolut F1 Team,Hinwil,Switzerland,29.8,Zurich Airport,ZRH
+t11,Cadillac Formula 1 Team,Fishers,United States,53.2,Indianapolis International Airport,IND
+t12,Formula One Group,London,United Kingdom,26.1,London Heathrow Airport,LHR
